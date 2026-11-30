@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lisy Mianjoria · Lisy</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffffff">
+<style>
+:root{--blue:#00c2ff;--ink:#0b0b0b;--muted:#6b6b6b;--line:#dedede}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}main{width:min(calc(100% - 48px),560px);margin:auto;padding:clamp(40px,12vh,120px) 0 40px}h1{font-size:28px;font-weight:500;letter-spacing:.02em;margin:0}.rule{height:2px;width:48px;background:var(--blue);margin:6px 0 18px}.rose{font-size:26px;margin:8px 0 20px;display:inline-block}h2{font-size:clamp(28px,6vw,38px);line-height:1.15;font-weight:400;letter-spacing:-.04em;margin:20px 0 4px}.book{border-top:1px solid var(--blue);padding-bottom:24px}.author{color:var(--muted);margin:0;font-size:15px}.offers{display:grid;gap:12px}.offer{border:1px solid var(--line);padding:16px;display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:12px}.symbol{display:flex;align-items:center;justify-content:center;gap:2px}.symbol svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.symbol.both svg{width:20px;height:20px}.label{font-size:15px;font-weight:500;margin:0;line-height:1.3}.price{margin:5px 0 0;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}button{font:inherit;cursor:pointer}.buy{border:0;background:var(--ink);color:#fff;padding:10px 16px;min-height:44px;font-size:14px;font-weight:500}.buy:hover{background:var(--blue);color:var(--ink)}button:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:3px}dialog{width:min(calc(100% - 40px),420px);border:1px solid var(--line);padding:24px;color:var(--ink)}dialog::backdrop{background:#0006}.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:16px}.dialog-head h2{font-size:26px;margin:0}.close{background:none;border:0;font-size:25px;min-width:44px;min-height:44px}.details{margin:18px 0 0}.details div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--line)}dt{color:var(--muted);font-size:14px}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:anywhere}footer{border-top:1px solid var(--blue);margin-top:30px;padding-top:14px;font-size:14px;display:flex;gap:20px;flex-wrap:wrap}a{color:var(--ink);text-decoration-color:var(--blue);text-underline-offset:3px}@media(max-width:390px){main{width:calc(100% - 32px)}.offer{padding:12px;gap:8px;grid-template-columns:36px minmax(0,1fr) auto}.buy{padding:10px 12px}}
+
+.proof{border-top:1px solid var(--line);margin-top:10px;padding-top:16px;display:grid;gap:12px}.proof label{display:grid;gap:5px;font-size:14px;color:var(--muted)}.proof input{width:100%;min-width:0;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:0;font:inherit;color:var(--ink);background:#fff}.proof input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.proof small{font-size:12px;color:var(--muted);text-align:center}.proof .buy{width:100%}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute"><defs><symbol id="book" viewBox="0 0 24 24"><path d="M12 5c-3-2-6-2-10-1v15c4-1 7-1 10 1 3-2 6-2 10-1V4c-4-1-7-1-10 1Zm0 0v15"/></symbol><symbol id="audio" viewBox="0 0 24 24"><path d="M3 13v-2a9 9 0 0 1 18 0v2M3 13h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Zm18 0h-3a2 2 0 0 0-2 2v3a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2Z"/></symbol></defs></svg>
+<main>
+<header><h1>lisy</h1><div class="rule" aria-hidden="true"></div><div class="rose" aria-hidden="true">🌹</div></header>
+<section class="book" aria-labelledby="book-title"><h2 id="book-title">Lisy Mianjoria</h2><p class="author">Mose Njo</p></section>
+<section class="offers" aria-label="Lisy Mianjoria">
+<article class="offer"><div class="symbol" aria-hidden="true"><svg><use href="#book"/></svg></div><div><h3 class="label">Ebook</h3><p class="price">Ar 10,000</p></div><button type="button" class="buy" data-amount="Ar 10,000" data-object="ebook" aria-label="Acheter l’ebook">Acheter</button></article>
+<article class="offer"><div class="symbol" aria-hidden="true"><svg><use href="#audio"/></svg></div><div><h3 class="label">Audiobook</h3><p class="price">Ar 15,000</p></div><button type="button" class="buy" data-amount="Ar 15,000" data-object="audiobook" aria-label="Acheter l’audiobook">Acheter</button></article>
+<article class="offer"><div class="symbol both" aria-hidden="true"><svg><use href="#book"/></svg><svg><use href="#audio"/></svg></div><div><h3 class="label">Ebook + audiobook</h3><p class="price">Ar 20,000</p></div><button type="button" class="buy" data-amount="Ar 20,000" data-object="ebook audiobook" aria-label="Acheter l’ebook et l’audiobook">Acheter</button></article>
+</section>
+<dialog id="payment" aria-labelledby="payment-title"><div class="dialog-head"><h2 id="payment-title">MVola</h2><form method="dialog"><button class="close" aria-label="Fermer">×</button></form></div><dl class="details"><div><dt>Numéro</dt><dd>0341908699</dd></div><div><dt>Nom</dt><dd>anjoanina</dd></div><div><dt>Montant</dt><dd id="amount"></dd></div><div><dt>Objet</dt><dd id="object"></dd></div></dl><form class="proof" id="proof"><label>Nom<input type="text" name="name" autocomplete="name" required maxlength="150"></label><label>E-mail<input type="email" name="email" autocomplete="email" required></label><label>Référence MVola<input type="text" name="reference" required maxlength="100" autocapitalize="off" spellcheck="false"></label><button type="submit" class="buy">Envoyer</button><small>Votre application de messagerie s’ouvrira.</small></form></dialog>
+<footer><a href="https://mosenjo.com/">mose njo</a><a href="https://atlisy.org/">atlisy</a><a href="mailto:hello@mosenjo.com">contact</a></footer>
+</main>
+<script>
+const payment=document.getElementById('payment');
+for(const button of document.querySelectorAll('.offer .buy')){button.addEventListener('click',()=>{document.getElementById('amount').textContent=button.dataset.amount;document.getElementById('object').textContent=button.dataset.object;payment.showModal()})}
+
+const proof=document.getElementById('proof');
+proof.addEventListener('submit',event=>{event.preventDefault();const values=new FormData(proof);const ref=String(values.get('reference')).trim();if(!ref){proof.elements.reference.setCustomValidity('Référence MVola');proof.elements.reference.reportValidity();return}const subject='Lisy Mianjoria — '+document.getElementById('object').textContent;const body='Nom: '+String(values.get('name')).trim()+'\nE-mail: '+values.get('email')+'\nMontant: '+document.getElementById('amount').textContent+'\nRéférence MVola: '+ref;window.location.href='mailto:hello@mosenjo.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)});proof.elements.reference.addEventListener('input',()=>proof.elements.reference.setCustomValidity(''));
+</script>
+</body>
+</html>
